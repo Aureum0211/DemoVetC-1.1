@@ -1,0 +1,38 @@
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmPrincipal.resources
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmPropieatario.resources
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmVeterinario.resources
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\Presentacion.exe.config
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\Presentacion.exe
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\Presentacion.pdb
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\BLL.dll
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\ENTITY.dll
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\DAL.dll
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\BLL.pdb
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\ENTITY.pdb
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\bin\Debug\DAL.pdb
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.exe
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\BLL.dll
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\ENTITY.dll
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\DAL.dll
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\BLL.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\ENTITY.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\bin\Debug\DAL.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmPrincipal.resources
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmPropieatario.resources
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.FrmVeterinario.resources
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\Presentacion\obj\Debug\Presentacion.pdb

@@ -1,0 +1,12 @@
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\bin\Debug\ENTITY.dll
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\bin\Debug\ENTITY.pdb
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\obj\Debug\ENTITY.csproj.AssemblyReference.cache
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\obj\Debug\ENTITY.csproj.CoreCompileInputs.cache
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\obj\Debug\ENTITY.dll
+D:\unicesar 2026\CLASES - 2026-1\P3\SRC\Vet-demo\ENTITY\obj\Debug\ENTITY.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\bin\Debug\ENTITY.dll
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\bin\Debug\ENTITY.pdb
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\obj\Debug\ENTITY.csproj.AssemblyReference.cache
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\obj\Debug\ENTITY.csproj.CoreCompileInputs.cache
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\obj\Debug\ENTITY.dll
+C:\Users\lechu\Downloads\Vet-demo (2)\Vet-demo\ENTITY\obj\Debug\ENTITY.pdb
